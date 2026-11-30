@@ -81,7 +81,7 @@
 
 // 3
 // void show(const std::vector<int>& v){
-//     for (int ind; ind < v.size();ind++){
+//     for (int ind = 0; ind < v.size();ind++){
 //         std::cout<< ' ' << v[ind];
 //     }
 // }
